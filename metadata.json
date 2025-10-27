@@ -1,0 +1,7 @@
+{
+  "name": "NEXO 4 HR",
+  "description": "A custom ERPNext-style app for employee attendance and HR self-service, including check-in/out with GPS, leave applications, leave balance dashboards, and salary slip access.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
